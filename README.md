@@ -35,6 +35,17 @@ The game comes in **three files**, because it's too big for one. You need **all 
 - Townspeople who fight back if you attack them
 - And a few things I'm not telling you about yet
 
+## Switching mentor styles
+
+You can learn as many mentor styles as you like, but only **two can be active** at the same time. If you learn a third one, it's set aside, and its skills can't go on your bar yet. To switch:
+
+1. Go to a **wayshrine**, or stand close to a **mentor**. It only works there.
+2. Open the skills window, pick a style you're using now and choose **Set aside** at the top.
+3. Open the new style and choose **Make active** at the top.
+4. Put its skills on your bar.
+
+You don't lose anything. A style you set aside stays learned, and you can switch back anytime.
+
 ## Found a bug? Please tell me!
 
 Play it, break it, and [**report the bug here**](https://github.com/iBillyRadio/requiem-of-embers/issues/new) so I can go back and fix it. You need a free GitHub account for that.
