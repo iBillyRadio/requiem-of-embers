@@ -1,5 +1,7 @@
 # Requiem of Embers
 
+![Some of the heroes you can play](characters.jpg)
+
 **A new dark fantasy action RPG, made by a gamer who doesn't want to see this genre die.**
 
 It feels like a dying genre. So I'm creating a new game for it, from a gamer's point of view.
@@ -31,7 +33,7 @@ The game comes in **three files**, because it's too big for one. You need **all 
 - Two areas to explore: Vesperwake and Wrackmourn
 - Weapon mentors to learn from
 - Townspeople who fight back if you attack them
-- Random world bosses that roam the land or guard their ground
+- And a few things I'm not telling you about yet
 
 ## Found a bug? Please tell me!
 
