@@ -6,13 +6,24 @@ It feels like a dying genre. So I'm creating a new game for it, from a gamer's p
 
 This is an early version. It's playable, it's growing, and it has bugs. That's where you come in.
 
-## Play it
+## How to play
+
+The game comes in **three files**, because it's too big for one. You need **all three**.
 
 1. Go to [**Releases**](https://github.com/iBillyRadio/requiem-of-embers/releases) and open the newest version.
-2. Download **all** the files listed there and follow the short steps on that page.
-3. Windows may warn you that it doesn't know this game yet. That's because it's new and not signed.
+2. Download all three files:
+   - `RequiemOfEmbers_part1.zip`
+   - `RequiemOfEmbers_part2.zip`
+   - `RequiemOfEmbers_part3.zip`
+3. Make a new folder, for example `Requiem of Embers`.
+4. Unzip **all three into that same folder**. If Windows asks about folders that already exist, say yes.
+5. Double-click **`Emberfall.exe`**.
 
-You need a 64-bit Windows PC with a dedicated graphics card. So far it has only been tested on one PC, so tell me how it runs on yours. Controller and keyboard both work.
+**It doesn't start?** Check that all three files are unzipped into the same folder. If one is missing, the game won't start.
+
+**Windows shows a warning?** The game is new and not signed, so Windows doesn't know it yet. Click **More info**, then **Run anyway**. Only do this if you downloaded it from this page.
+
+**What you need:** a 64-bit Windows PC with a dedicated graphics card and about 10 GB of free space for downloading and unzipping. So far the game has only been tested on one PC, so tell me how it runs on yours. Controller and keyboard both work.
 
 ## What's in it right now
 
