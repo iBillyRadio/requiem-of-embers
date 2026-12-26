@@ -48,3 +48,17 @@ It helps a lot if you write:
 - A **screenshot**, if you have one
 
 Ideas are welcome too. Thank you for playing!
+
+## Rights and licenses
+
+**Statement by iBillyRadio, December 26, 2026, 20:21 UTC:**
+
+- The character and creature models were made for this game with Meshy under a paid plan. I own them or have the right to use them.
+- The music was composed for this game. It isn't taken from any other game.
+- Everything I didn't make myself (engine, some nature models, animations, sound recordings, instrument samples and fonts) is used under a license that allows it in a game. Sources that ask for credit are listed in [**CREDITS.md**](CREDITS.md).
+- To the best of my knowledge, nothing in this game is used without permission. No files were taken from other games.
+- AI tools helped make parts of this game, including models, code and the temporary voices.
+
+Think something here belongs to you? Please [**tell me**](https://github.com/iBillyRadio/requiem-of-embers/issues/new) and I'll look into it and fix it.
+
+Requiem of Embers © 2026 iBillyRadio. You're welcome to download and play it for free. Please don't sell it, re-upload it or take its files for other projects. Third-party parts stay under their own licenses.
